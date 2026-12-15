@@ -1,0 +1,40 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Environment variables and credentials
+.env
+.env.*
+!.env.example
+
+# Local datasets
+data/
+datasets/
+
+# Model weights and checkpoints
+checkpoints/
+*.keras
+*.h5
+*.hdf5
+*.ckpt*
+*.weights
+*.tflite
+*.onnx
+
+# Generated cache and logs
+cache/
+logs/
+*.log
+
+# IDE
+.vscode/
+.idea/
+
+# Operating system
+.DS_Store
+Thumbs.db
