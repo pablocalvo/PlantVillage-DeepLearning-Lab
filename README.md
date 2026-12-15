@@ -36,3 +36,32 @@ Scikit-learn, Matplotlib and Jupyter Notebook.
 
 Experimental research archive.
 Documentation and publication review in progress.
+
+## Academic Origin and Authorship
+
+This research originated within a collaborative academic project
+for the Artificial Intelligence course of the Bachelor's Degree
+in Data Science at Universidad Nacional Guillermo Brown (UNaB),
+Argentina, in 2026.
+
+### Original Academic Project Team
+
+- Cristian Alias
+- Pablo Calvo
+- Eduardo Morales
+
+**Course Professor:** Pablo Moreira.
+
+### About This Repository
+
+This repository preserves the independent experimental
+development conducted by Pablo Calvo prior to the final
+integration of the academic group project.
+
+It documents the original research methodology, architectural
+decisions, mathematical foundations, experimental results,
+error analysis and model reproducibility strategies.
+
+The original academic submission is maintained separately:
+
+[Original Academic Repository](https://github.com/cris73tian/TPF-IA-PlantVillage)
